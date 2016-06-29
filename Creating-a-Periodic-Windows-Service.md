@@ -6,8 +6,6 @@ A periodic Windows service, in terms of this repository, is a service with a `Ti
 
 The TopShelf.StarterPack.Core contains an abstract class for accelerating development so that you get quickly get started with a periodic Topshelf Windows service and focus on business logic. The `PeriodicServiceBase` class is preconfigured with the methods necessary for a Topshelf Windows service that will raises periodic events based on the timer period passed to the constructor.
 
-Wh
-
 ### Creating a periodic Windows service using `PeriodicServiceBase`
 
  1. Add a new Console Application to your solution.
