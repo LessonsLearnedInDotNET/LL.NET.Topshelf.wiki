@@ -20,4 +20,5 @@ Wh
     3. `public override void OnStop()`
     4. `public override void OnPeriodExpired()`
  6. Add business logic required for each method.
- 7. Configure Topshelf and log4net with new service class in `Program` class.
+ 7. Configure Topshelf and log4net with new service class in `Program` class. See [Configuring a Topshelf service in a Console application](https://github.com/LessonsLearnedInDotNET/LL.NET.Topshelf/wiki/Configuring-a-Topshelf-Service-in-a-Console-Application) for more details. You can also see the actual code in the ExamplePerioicService project.
+ 8. Add the `log4net.config` file and copy the code from the ExamplePeriodicService project. Be sure to set `Copy always` on the file properties and update the `<file>` value attribute in accordance with the comment in the `log4net.config` file. This configure sets up a rolling file appender and a console appender for log4net.
